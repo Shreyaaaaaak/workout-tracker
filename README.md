@@ -1,4 +1,5 @@
 # 💪 Workout Tracker API
+ Project URL: https://roadmap.sh/projects/fitness-tracker
 
 A production-ready RESTful API for tracking workouts, exercises, and fitness progress — built with FastAPI, MySQL, and JWT authentication.
 
